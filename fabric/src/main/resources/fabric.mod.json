@@ -7,7 +7,7 @@
 	"authors": [
 		"Me!"
 	],
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/wild-behavior/icon.png",
 	"environment": "*",
 	"entrypoints": {
